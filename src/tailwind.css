@@ -1,0 +1,11 @@
+/**
+ * Tailwind CSS v4 Configuration
+ * 
+ * Bruker CSS-first konfigurasjon som anbefalt i Tailwind v4
+ */
+@import "tailwindcss";
+
+@theme {
+  /* Custom design tokens */
+  --color-brand: oklch(0.69 0.17 233);
+}

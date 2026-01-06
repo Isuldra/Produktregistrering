@@ -1,0 +1,19 @@
+---
+include:
+  - "./.cursorrules/README.md"
+  - "./.cursorrules/project.md"
+  - "./.cursorrules/apes.md"
+  - "./.cursorrules/pedestals.md"
+  - "./.cursorrules/validation.md"
+  - "./.cursorrules/tech-stack.md"
+  - "./.cursorrules/frontend-evaluation.md"
+  - "./.cursorrules/bun.md"
+  - "./.cursorrules/tailwind.md"
+  - "./.cursorrules/clean-code.md"
+  - "./.cursorrules/gitflow.md"
+---
+
+# Cursor Rules Index
+
+Alle Cursor-regler ligger nå i `./.cursorrules/`. Se `README.md` i den mappen for oversikt. Denne filen inkluderer de underliggende reglene slik at Cursor laster dem automatisk.
+
